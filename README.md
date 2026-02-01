@@ -1,69 +1,82 @@
-# React + TypeScript + Vite
+# 🏫 Applied Electronics and Instrumentation Engineering (AEIE) Department
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to the **Applied Electronics and Instrumentation Engineering (AEIE)** Department!  
+This repository/document serves as an overview of our department's mission, academic programs, research initiatives, lab infrastructure, and other key resources.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🎯 Vision
 
-## Expanding the ESLint configuration
+To become a center of excellence in **Applied Electronics and Instrumentation**, fostering innovation, research, and skilled professionals to meet the evolving needs of industry and society.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default tseslint.config([
-  globalIgnores(["dist"]),
-  {
-    files: ["**/*.{ts,tsx}"],
-    extends: [
-      // Other configs...
+## 🧭 Mission
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+- To impart strong theoretical and practical knowledge in electronics and instrumentation.
+- To promote interdisciplinary learning and problem-solving skills.
+- To encourage research, innovation, and industry collaboration.
+- To develop professionals with ethics, social responsibility, and leadership skills.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ["./tsconfig.node.json", "./tsconfig.app.json"],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-]);
-```
+---
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 📚 Academic Programs
 
-```js
-// eslint.config.js
-import reactX from "eslint-plugin-react-x";
-import reactDom from "eslint-plugin-react-dom";
+### Undergraduate Program
+- **B.Tech in Applied Electronics and Instrumentation Engineering**
+  - Duration: 4 years (8 semesters)
+  - Curriculum includes: Sensors & Transducers, Industrial Instrumentation, Analog & Digital Electronics, Embedded Systems, Control Systems, Process Control, PLC/SCADA, IoT, etc.
 
-export default tseslint.config([
-  globalIgnores(["dist"]),
-  {
-    files: ["**/*.{ts,tsx}"],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs["recommended-typescript"],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ["./tsconfig.node.json", "./tsconfig.app.json"],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-]);
-```
+### Postgraduate Program *(if applicable)*
+- **M.Tech in Instrumentation Engineering**
+  - Specializations may include Biomedical Instrumentation, Industrial Automation, etc.
+
+---
+
+## 🧪 Laboratories & Facilities
+
+- **Basic Electronics Lab**
+- **Sensors & Transducers Lab**
+- **Process Control Lab**
+- **Microprocessor and Microcontroller Lab**
+- **Digital Signal Processing Lab**
+- **PLC & SCADA Lab**
+- **IoT & Embedded Systems Lab**
+- **Simulation & Modeling Lab (MATLAB, LabVIEW)**
+
+---
+
+## 🧑‍🔬 Research & Projects
+
+We encourage students and faculty to engage in R&D activities in the following areas:
+- Industrial Automation
+- Smart Sensors and IoT
+- Biomedical Instrumentation
+- Robotics and Control
+- Signal Processing and AI applications in Instrumentation
+
+---
+
+## 🤝 Industry Collaboration & Training
+
+- MoUs with reputed industries and organizations
+- Internship and industrial training opportunities
+- Workshops, seminars, and guest lectures by industry experts
+- Projects in collaboration with industries
+
+---
+
+## 📈 Career Opportunities
+
+Graduates can pursue careers as:
+- Instrumentation Engineers
+- Automation Engineers
+- Control System Engineers
+- Embedded Systems Developers
+- R&D Engineers
+- Further studies in M.Tech, MS, Ph.D., or management
+
+---
+
+## 📂 Repository Contents *(if hosted on GitHub or similar)*
+
